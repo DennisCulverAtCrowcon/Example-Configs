@@ -1,0 +1,74 @@
+Test Name,Current Limit (A),PSU Voltage (V),Minimum,Maximum,Reading Type,Reading,Pass / Fail,Notes
+Filename,,,,,,,,SprintProPCBTest_160319-133341_0x24F319025A2CE863.csv
+Test Software Build Version,0.000000,0.000000,0.000000,0.000000,,0.0000,PASS,Software Build Version: 1.8P (14/09/18)
+Initial Power On Test,1.500000,4.000000,0.000000,0.000000,DC Volts,4.0000,PASS,Rail sag is -0.000 V
+Power Test : Permanent 3V Supply ON,1.500000,4.000,2.9400,3.0600,DC Volts,2.9980,PASS,PASS
+Power Test : Permanent 2V5 Reference ON,1.500000,4.000,2.4000,2.6000,DC Volts,2.5100,PASS,PASS
+Power Test : Switched 5V Supply OFF,1.500000,4.000,-0.1000,1.0000,DC Volts,0.0680,PASS,PASS
+Power Test : Switched 3V Supply OFF,1.500000,4.000,-0.1000,1.0000,DC Volts,0.5588,PASS,PASS
+Power Test : Switched 3V6 Supply OFF,1.500000,4.000,-0.1000,1.0000,DC Volts,0.0029,PASS,PASS
+Bootload Firmware,1.500000,4.000000,0.000000,0.000000,None,0.0000,PASS,Bootload PASS (App: CRC: 00004D51 Flash: CRC: 00007E12 Bin CRC32: E8A03965)
+Power Test : Switched 5V Supply ON [Voltmeter],1.500000,4.000,4.9000,5.1000,DC Volts,5.0410,PASS,PASS
+Power Test : Switched 5V Supply ON [UUT],1.500000,4.000,4.9000,5.1000,DC Volts,5.0400,PASS,PASS
+Power Test : Switched 3V Supply ON [Voltmeter],1.500000,4.000,2.9400,3.0600,DC Volts,2.9930,PASS,PASS
+Power Test : Switched 3V6 Supply ON [Voltmeter],1.500000,4.000,3.4920,3.7080,DC Volts,3.6186,PASS,PASS
+Switched 0V8 Reference ON [Voltmeter],1.500000,4.000,0.776,0.824,DC Volts,0.798,PASS,PASS
+Board Revision,1.500000,4.000000,0.000000,0.000000,None,0.0000,PASS,Board revision: 0
+Software Version,1.500000,4.000000,0.000000,0.000000,None,0.0000,PASS,Software version: V8 i1.02
+Unique ID,1.500000,4.000000,0.000000,0.000000,None,0.0000,PASS,Unique ID: 0x24f319025a2ce863 (02662499302599616611)
+Serial Number,1.500000,4.000000,0.000000,0.000000,None,0.0000,PASS,Serial Number: ?
+RTC advance : initial read,1.500000,4.000000,0.000000,0.000000,None,318767152.0000,PASS,PASS
+Start FS Format,1.500000,4.000,2.000,2.000,None,2.000,PASS,Status: Busy performing format
+Display Test : UI test 1,1.500000,4.000,0.000,0.000,User Response,0.000,PASS,Backlight Test [off/low/full]
+Display Test : UI test 2,1.500000,4.000,0.000,0.000,User Response,0.000,PASS,Scrolling Colour Bars
+Sounder Test,1.500000,4.000,0.000,0.000,User Response,0.000,PASS,PASS
+Key Test : No Keys,1.500000,4.000000,0,0,Binary,1,PASS,
+Key Test : Left Key,1.500000,4.000000,0,0,Binary,1,PASS,
+Key Test : Centre Key,1.500000,4.000000,0,0,Binary,1,PASS,
+Key Test : Right Key,1.500000,4.000000,0,0,Binary,1,PASS,
+Key Test : Enter-Power Key,1.500000,4.000000,0,0,Binary,1,PASS,
+Charging Test : Trickle Charge,1.5,1.000,0.049,0.051,DC Amps,0.050,PASS,PASS
+Charging Test : Constant Charge,1.5,3.000,0.490,0.510,DC Amps,0.500,PASS,PASS
+Charging Test : Charged Cutoff (Room Temp),1.5,4.200,-0.100,0.100,DC Amps,0.000,PASS,PASS
+Charging Test : Charge Cutoff (Too Hot),1.5,3.000,-0.100,0.100,DC Amps,0.000,PASS,PASS
+Charging Test : Charge Cutoff (Too Cold),1.5,3.000,-0.100,0.100,DC Amps,0.000,PASS,PASS
+Battery Level Test : Level Detect [Voltmeter],1.500000,4.000,1.90,2.10,DC Volts,1.994,PASS,PASS
+Battery Level Test : Level Detect [UUT],1.500000,4.000,49795,55037,Raw ADC,52239,PASS,PASS (3.99 V)
+Pump Test : Pump OFF Current [UUT],1.500000,4.000,0,2621,Raw ADC,0,PASS,PASS
+Pump Test : Normal Load Current [UUT],1.500000,4.000,17524,21418,Raw ADC,18383,PASS,PASS
+Pump Test : Double Load Current [UUT],1.500000,4.000,27809,33989,Raw ADC,30263,PASS,PASS
+Pump Test : Triple Load Current [UUT],1.500000,4.000,35546,43445,Raw ADC,39498,PASS,PASS
+CO Sensor Test : CE_RE Ref Voltage,1.500000,4.000,0.4500,0.5500,DC Volts,0.5018,PASS,PASS
+CO Sensor Test : Low Range Test 0ppm [UUT],1.500000,4.000,11794,14414,Raw ADC,13094,PASS,PASS
+CO Sensor Test : Mid Range Test 2500ppm [UUT],1.500000,4.000,21675,26491,Raw ADC,24356,PASS,PASS
+CO Sensor Test : High Range Test 5000ppm [UUT],1.500000,4.000,31643,38675,Raw ADC,35690,PASS,PASS
+NO Sensor Test : CE_RE Ref Voltage,1.500000,4.000,0.1800,0.2200,DC Volts,0.2015,PASS,PASS
+NO Sensor Test : Low Range Test 0ppm [UUT],1.500000,4.000,11794,14414,Raw ADC,13107,PASS,PASS
+NO Sensor Test : Mid Range Test 100ppm [UUT],1.500000,4.000,16694,20404,Raw ADC,18578,PASS,PASS
+NO Sensor Test : High Range Test 250ppm [UUT],1.500000,4.000,24026,29365,Raw ADC,26732,PASS,PASS
+O2 Sensor Test : CE_RE Ref Voltage,1.500000,4.000,1.6650,2.0350,DC Volts,1.8570,PASS,PASS
+O2 Sensor Test : Low Range Test 0% [UUT],1.500000,4.000,49329,60291,Raw ADC,56071,PASS,PASS
+O2 Sensor Test : Mid Range Test 10% [UUT],1.500000,4.000,30187,36895,Raw ADC,33814,PASS,PASS
+O2 Sensor Test : High Range Test 20.9% [UUT],1.500000,4.000,8075,9869,Raw ADC,9500,PASS,PASS
+Thermocouple Test : Digital CJC Read,1.500000,4.000,10.000,40.000,Deg C,23.390,PASS,PASS
+Thermocouple Test : Flow TC_Open Circuit [UUT],1.500000,4.000,0,2752,Raw ADC,2,PASS,PASS
+Thermocouple Test : Flow TC_Short Circuit [UUT],1.500000,4.000,19923,22021,Raw ADC,20812,PASS,PASS
+Thermocouple Test : Flow TC_400degC [UUT],1.500000,4.000,33807,37365,Raw ADC,34427,PASS,PASS
+Thermocouple Test : Flow TC_800degC [UUT],1.500000,4.000,48098,53160,Raw ADC,50523,PASS,PASS
+Thermocouple Test : Return TC_Open Circuit [UUT],1.500000,4.000,0,2752,Raw ADC,11,PASS,PASS
+Thermocouple Test : Return TC_Short Circuit [UUT],1.500000,4.000,19923,22021,Raw ADC,20722,PASS,PASS
+Thermocouple Test : Return TC_400degC [UUT],1.500000,4.000,33807,37365,Raw ADC,34540,PASS,PASS
+Thermocouple Test : Return TC_800degC [UUT],1.500000,4.000,48098,53160,Raw ADC,50743,PASS,PASS
+Leakwand Test : LEAK_5V OFF [Voltmeter],1.500000,4.000,-0.1000,0.3000,DC Volts,0.0418,PASS,PASS
+Leakwand Test : LEAK_5V ON [Voltmeter],1.500000,4.000,4.9000,5.1000,DC Volts,5.0390,PASS,PASS
+Leakwand Test : Leakwand Test : Leak Supply Current_Heater OFF [UUT],1.500000,4.000,0,2621,Raw ADC,13,PASS,PASS
+Leakwand Test : Leakwand Test : Leak Supply Current_Heater ON [UUT],1.500000,4.000,36036,44044,Raw ADC,38805,PASS,PASS
+Leakwand Test : Leak Current Disconnected [UUT],1.500000,4.000,0,12252,Raw ADC,14,PASS,PASS
+Leakwand Test : Leak Signal Clean Air [UUT],1.500000,4.000,16997,20774,Raw ADC,18524,PASS,PASS
+Leakwand Test : Leak Signal 10000ppm [UUT],1.500000,4.000,41990,51321,Raw ADC,45615,PASS,PASS
+Format Complete Test,1.500000,4.000,0.000,0.000,None,0.000,PASS,Status: OK
+File System Operation,1.500000,4.000,0.000,0.000,None,0.000,PASS,Write PASS/ Content Check PASS/ File Delete PASS
+RTC Advance : final read,1.500000,4.000000,-3.000000,3.000000,None,318767326.0000,PASS,Test Time Diff 173 s : UUT Time Diff 174 s : UUT Start Val 318767152 s : UUT End Val 318767326 s
+Infrared Test : Test Message,1.500000,4.000,0.000,0.000,None,0.000,PASS,PASS
+Bluetooth Test : Comms Test,1.500000,4.000,0,0,UUT Response,2,PASS,PASS (Test Passed)
+
